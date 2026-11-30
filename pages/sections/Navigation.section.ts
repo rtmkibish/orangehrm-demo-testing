@@ -66,7 +66,8 @@ export class NavigationSection {
   }
 
   async goto<K extends keyof PagesTypes>(pageName: K): Promise<PagesTypes[K]> {
-    const { AdminUserManagement } = await import("../admin/AdminUserManagement.page"); // Avoiding circular import dependencies 
+    const { AdminUserManagement } =
+      await import("../admin/AdminUserManagement.page"); // Avoiding circular import dependencies
     const { DashboardPage } = await import("../DashboardPage.page");
 
     const pagesMap: PagesMap = {
